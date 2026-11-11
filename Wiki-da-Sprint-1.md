@@ -7,8 +7,8 @@ A sprint teve como foco o estudo e a documentação das histórias de usuário e
 - Criação de uma tag de *release* associada ao Pull Request de entrega.
 
 ## Histórias de Usuário:
-**Issue #1** (Cadastro de Usuários): [`features/cadastro.feature`](https://github.com/neatzzy/UnB_RU/issues/1)
-**Issue #2** (Recarga de Saldo): [`features/recargaSaldo.feature`](https://github.com/neatzzy/UnB_RU/issues/2)
+**Issue #1** (Cadastro de Usuários): [`features/cadastro.feature`](https://github.com/neatzzy/UnB_RU/issues/1)  
+**Issue #2** (Recarga de Saldo): [`features/recargaSaldo.feature`](https://github.com/neatzzy/UnB_RU/issues/2)  
 **Issue #3** (Extrato e Histórico): [`features/extrato.feature`](https://github.com/neatzzy/UnB_RU/issues/3)
 **Issue #4** (Autenticação do Funcionário): [`features/autenticacaoDoFuncionario.feature`](https://github.com/neatzzy/UnB_RU/issues/4)
 **Issue #5** (Configuração de Ponto de Acesso): [`features/configuracaoDePontoDeAcesso.feature`](https://github.com/neatzzy/UnB_RU/issues/5)
